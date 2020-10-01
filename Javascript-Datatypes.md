@@ -1,5 +1,5 @@
-# Datatypes in Javascript:
-Programming languages all have built-in data structures, but these often differ from one language to another. We will list the built-in data structures available in JavaScript and what properties they have; these can be used to build other data structures. Wherever possible, comparisons with other languages are drawn.
+
+> Programming languages all have built-in data structures, but these often differ from one language to another. We will list the built-in data structures available in JavaScript and what properties they have; these can be used to build other data structures. Wherever possible, comparisons with other languages are drawn.
 
 ---
 
