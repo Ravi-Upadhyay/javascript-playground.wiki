@@ -8,7 +8,6 @@
     * [Javascript Operators](https://github.com/Ravi-Upadhyay/javascript-playground/wiki/Javascript-Operators)
 * [Javascript Objects](https://github.com/Ravi-Upadhyay/javascript-playground/wiki/Javascript-Objects)
     * [Object Properties]()
-        * [Check for the properties]
     * [Object Methods]()
 
 ***
