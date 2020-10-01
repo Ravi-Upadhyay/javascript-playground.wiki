@@ -1,1 +1,8 @@
-Welcome to the javascript-playground wiki!
+Javascript has so many mysteries around it. No matter at what level you are working on there are always some basics you can look into to refresh or update your level of understanding.
+
+___
+
+## Index: 
+
+- [JS Datatypes]()
+- [JS Operations]()
